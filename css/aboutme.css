@@ -1,0 +1,577 @@
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #FAF9F6;
+    --ivory: #FFFFF0;
+
+    --green-light: #64E3A1;
+    --green: #41DC8E;
+    --green-dark: #23965D;
+
+    --footer: #23965D;
+    --heading: #303B34;
+    --text: #454D47;
+    --muted: #777F78;
+
+    --white: #FFFFFF;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+
+    font-family: 'DM Sans', sans-serif;
+
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.site-header {
+    width: 100%;
+    background-color: var(--white);
+
+    padding: 22px 6%;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.header-container {
+    max-width: 1250px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+.logo {
+    color: var(--heading);
+
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navigation a {
+    color: var(--text);
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: color 0.2s ease;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--green-dark);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.about-hero {
+    min-height: 300px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 65px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #E5F8EC,
+        #F5FFF8
+    );
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.eyebrow,
+.section-label {
+    color: var(--green-dark);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    margin-bottom: 12px;
+}
+
+.about-hero h1 {
+    font-family: 'Playfair Display', serif;
+
+    color: var(--heading);
+
+    font-size: clamp(38px, 5vw, 58px);
+
+    margin-bottom: 15px;
+}
+
+.about-hero p:last-child {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+
+/* =========================
+   ABOUT ME SECTION
+========================= */
+
+.about-section {
+    padding: 90px 25px;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+
+    align-items: center;
+    gap: 65px;
+}
+
+.about-image {
+    width: 100%;
+    height: 480px;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+.about-text h2,
+.dogs-heading h2,
+.experience-heading h2 {
+    font-family: 'Playfair Display', serif;
+
+    color: var(--heading);
+
+    font-size: clamp(30px, 4vw, 42px);
+
+    margin-bottom: 20px;
+}
+
+.about-text p:not(.section-label) {
+    color: var(--text);
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin-bottom: 17px;
+}
+
+
+
+/* =========================
+   MY DOGS SECTION
+========================= */
+
+.dogs-section {
+    background-color: var(--ivory);
+    padding: 85px 25px;
+}
+
+.dogs-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.dogs-heading {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.dogs-heading > p:last-child {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.dogs-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.dog-card {
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: 18px;
+    background-color: #F5F5F0;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.dog-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.dog-card:hover img {
+    transform: scale(1.03);
+}
+/* =========================
+   EXPERIENCE SECTION
+========================= */
+
+.experience-section {
+    padding: 90px 25px;
+}
+
+.experience-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.experience-heading {
+    max-width: 700px;
+
+    text-align: center;
+
+    margin: 0 auto 45px;
+}
+
+.experience-heading > p:last-child {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+.experience-card {
+    background-color: var(--white);
+
+    padding: 30px 25px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 22px rgba(0, 0, 0, 0.045);
+
+    border: 1px solid rgba(35, 150, 93, 0.08);
+
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+.experience-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    background-color: #E5F8EC;
+
+    color: var(--green-dark);
+
+    font-size: 24px;
+}
+
+.experience-card h3 {
+    color: var(--heading);
+
+    font-size: 17px;
+
+    margin-bottom: 10px;
+}
+
+.experience-card p {
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   CLOSING SECTION
+========================= */
+
+.about-closing {
+    background-color: #E5F8EC;
+
+    text-align: center;
+
+    padding: 65px 25px;
+}
+
+.about-closing h2 {
+    font-family: 'Playfair Display', serif;
+
+    color: var(--heading);
+
+    font-size: clamp(27px, 4vw, 38px);
+
+    margin-bottom: 12px;
+}
+
+.about-closing p {
+    color: var(--text);
+
+    font-size: 15px;
+
+    margin-bottom: 25px;
+}
+
+.closing-button {
+    display: inline-block;
+
+    background-color: var(--green-dark);
+    color: var(--white);
+
+    padding: 13px 30px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.closing-button:hover {
+    background-color: var(--heading);
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+    background-color: var(--footer);
+    color: var(--white);
+
+    text-align: center;
+
+    padding: 25px 15px;
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.copyright {
+    margin-bottom: 4px;
+}
+
+.footer-credit {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 12px;
+}
+
+.footer-credit a {
+    color: var(--white);
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.footer-credit a:hover {
+    color: var(--green);
+    text-decoration: underline;
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .about-container {
+        gap: 35px;
+    }
+
+    .about-image {
+        height: 420px;
+    }
+
+    .experience-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 650px) {
+
+    .site-header {
+        padding: 18px 20px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .navigation {
+        width: 100%;
+
+        justify-content: center;
+        flex-wrap: wrap;
+
+        gap: 12px 22px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    .about-hero {
+        min-height: 240px;
+        padding: 50px 20px;
+    }
+
+    .about-section {
+        padding: 55px 20px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-image {
+        height: 380px;
+        max-width: 420px;
+        margin: auto;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .dogs-section {
+        padding: 60px 20px;
+    }
+
+    .dogs-gallery {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .dog-card {
+        height: 300px;
+    }
+
+    .experience-section {
+        padding: 60px 20px;
+    }
+
+    .experience-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .experience-card {
+        padding: 25px 20px;
+    }
+
+    .about-closing {
+        padding: 50px 20px;
+    }
+
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 380px) {
+
+    .navigation {
+        gap: 10px 15px;
+    }
+
+    .about-image {
+        height: 300px;
+    }
+
+    .dog-card {
+        height: 250px;
+    }
+
+}

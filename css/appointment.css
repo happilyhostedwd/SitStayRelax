@@ -1,0 +1,640 @@
+
+/* ==============================
+   GENERAL PAGE STYLING
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #FAF9F6;
+    --ivory: #FFFFF0;
+
+    --green-light: #64E3A1;
+    --green: #41DC8E;
+    --green-dark: #23965D;
+
+    --footer: #23965D;
+    --heading: #303B34;
+    --text: #454D47;
+    --muted: #777F78;
+
+    --white: #FFFFFF;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   HEADER
+================================ */
+
+.site-header {
+    width: 100%;
+    background-color: var(--ivory);
+    padding: 20px 6%;
+    border-bottom: 1px solid rgba(48, 59, 52, 0.08);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: var(--heading);
+    text-decoration: none;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--green-dark);
+}
+
+
+/* ==============================
+   HERO SECTION
+================================ */
+
+.appointments-hero {
+    width: 100%;
+    min-height: 310px;
+
+    background:
+        linear-gradient(
+            rgba(48, 59, 52, 0.55),
+            rgba(48, 59, 52, 0.55)
+        ),
+        var(--green-dark);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.eyebrow {
+    color: var(--green-dark);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero-content .eyebrow {
+    color: var(--green-light);
+}
+
+.hero-content h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(34px, 5vw, 52px);
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero-content p:not(.eyebrow) {
+    color: var(--white);
+    font-size: 16px;
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+
+/* ==============================
+   INTRODUCTION
+================================ */
+
+.appointments-intro {
+    width: 100%;
+    background-color: var(--ivory);
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.intro-content {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.intro-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(27px, 4vw, 36px);
+    color: var(--heading);
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.intro-content p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+
+/* ==============================
+   APPOINTMENT OPTIONS
+================================ */
+
+.appointment-options {
+    width: 100%;
+    padding: 75px 5%;
+}
+
+.appointment-grid {
+    max-width: 1350px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+    align-items: stretch;
+}
+
+
+/* ==============================
+   APPOINTMENT CARDS
+================================ */
+
+.appointment-card {
+    background-color: var(--ivory);
+
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(48, 59, 52, 0.07);
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.appointment-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 30px rgba(48, 59, 52, 0.12);
+}
+
+
+/* ==============================
+   CARD IMAGES
+================================ */
+
+.card-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+}
+
+
+/* ==============================
+   MIDDLE CARD IMAGE
+================================ */
+
+.service-image-placeholder {
+    background:
+        linear-gradient(
+            135deg,
+            #E9F2E9,
+            #D5EBDD
+        );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.placeholder-content {
+    padding: 20px;
+}
+
+.paw-icon {
+    display: block;
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+.placeholder-content p {
+    color: var(--heading);
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+
+/* ==============================
+   CARD CONTENT
+================================ */
+
+.card-content {
+    padding: 27px 25px;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-label {
+    color: var(--green-dark);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.card-content h2 {
+    font-family: "Playfair Display", serif;
+
+    font-size: 25px;
+    line-height: 1.3;
+
+    color: var(--heading);
+    margin-bottom: 15px;
+}
+
+.card-content p {
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+
+/* ==============================
+   CARD LIST
+================================ */
+
+.card-list {
+    list-style: none;
+    margin: 5px 0 25px;
+}
+
+.card-list li {
+    position: relative;
+
+    padding-left: 25px;
+    margin-bottom: 9px;
+
+    font-size: 13px;
+    color: var(--text);
+}
+
+.card-list li::before {
+    content: "✓";
+
+    position: absolute;
+    left: 0;
+
+    color: var(--green-dark);
+    font-weight: 700;
+}
+
+
+/* ==============================
+   CONSULTATION NOTE
+================================ */
+
+.consultation-note {
+    background-color: #F0F7EF;
+
+    border-left: 4px solid var(--green);
+    border-radius: 8px;
+
+    padding: 18px;
+    margin: 5px 0 25px;
+}
+
+.consultation-note h3 {
+    font-family: "Playfair Display", serif;
+
+    font-size: 18px;
+    color: var(--heading);
+
+    margin-bottom: 10px;
+}
+
+.consultation-note p {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.consultation-note p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   BUTTONS
+================================ */
+
+.appointment-button {
+    display: block;
+    width: 100%;
+
+    margin-top: auto;
+
+    padding: 14px 15px;
+
+    background-color: var(--green);
+    color: var(--heading);
+
+    text-align: center;
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    border-radius: 8px;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.appointment-button:hover {
+    background-color: var(--green-light);
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   CLOSING SECTION
+================================ */
+
+.appointments-closing {
+    background-color: #EAF5EB;
+
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.appointments-closing h2 {
+    font-family: "Playfair Display", serif;
+
+    font-size: 32px;
+    color: var(--heading);
+
+    margin-bottom: 12px;
+}
+
+.appointments-closing p {
+    max-width: 650px;
+    margin: 0 auto;
+
+    color: var(--text);
+    font-size: 14px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+    background-color: var(--footer);
+    color: var(--white);
+
+    text-align: center;
+
+    padding: 25px 15px;
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.copyright {
+    margin-bottom: 4px;
+}
+
+.footer-credit {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 12px;
+}
+
+.footer-credit a {
+    color: var(--white);
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.footer-credit a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+
+/* ==============================
+   TABLET
+================================ */
+
+@media (max-width: 1000px) {
+
+    .appointment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    /* Center the third card on tablet */
+    .appointment-card:last-child {
+        grid-column: 1 / -1;
+        width: 100%;
+        max-width: 550px;
+        justify-self: center;
+    }
+
+    .card-content {
+        padding: 25px;
+    }
+
+    .card-content h2 {
+        font-size: 24px;
+    }
+
+    .main-nav {
+        gap: 18px;
+    }
+
+}
+
+
+/* ==============================
+   MOBILE
+================================ */
+
+@media (max-width: 650px) {
+
+    .site-header {
+        padding: 18px 5%;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .main-nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .main-nav a {
+        font-size: 13px;
+    }
+
+    .appointments-hero {
+        min-height: 270px;
+        padding: 55px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p:not(.eyebrow) {
+        font-size: 14px;
+    }
+
+    .appointments-intro {
+        padding: 50px 20px;
+    }
+
+    .appointment-options {
+        padding: 45px 20px;
+    }
+
+    .appointment-grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        gap: 28px;
+    }
+
+    /* Reset tablet positioning */
+    .appointment-card:last-child {
+        grid-column: auto;
+        max-width: none;
+    }
+
+    .card-image {
+        height: 220px;
+    }
+
+    .card-content {
+        padding: 25px;
+    }
+
+    .card-content h2 {
+        font-size: 25px;
+    }
+
+    .card-list li {
+        font-size: 14px;
+    }
+
+    .appointment-button {
+        font-size: 14px;
+    }
+
+    .appointments-closing {
+        padding: 50px 20px;
+    }
+
+    .appointments-closing h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+/* ==============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 380px) {
+
+    .main-nav {
+        gap: 10px 14px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .card-content {
+        padding: 20px;
+    }
+
+    .appointment-button {
+        font-size: 13px;
+        padding: 13px 10px;
+    }
+
+    .card-content h2 {
+        font-size: 23px;
+    }
+
+    .paw-icon {
+        font-size: 55px;
+    }
+
+}

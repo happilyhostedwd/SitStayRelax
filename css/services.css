@@ -1,0 +1,658 @@
+
+/* =====================================
+   HAPPILY PETS - SERVICES PAGE
+===================================== */
+
+/* COLOR PALETTE */
+
+:root {
+    --green: #41DC8E;
+    --green-light: #64E3A1;
+
+    --white: #FAF9F6;
+    --ivory: #FFFFF0;
+    
+
+    --dark: #303B34;
+    --text: #454D47;
+    --muted: #777F78;
+
+    --border: #E5EAE4;
+    
+      --footer: #23965D;
+    --heading: #303B34;
+}
+
+
+/* =====================================
+   GLOBAL STYLES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--ivory);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.site-header {
+    background: var(--white);
+    padding: 18px 6%;
+    border-bottom: 1px solid var(--border);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #23965D;
+}
+
+.main-nav .nav-button {
+    background: var(--green);
+    color: var(--dark);
+    padding: 11px 21px;
+    border-radius: 5px;
+}
+
+.main-nav .nav-button:hover {
+    background: var(--green-light);
+    color: var(--dark);
+}
+
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.primary-button {
+    display: inline-block;
+
+    background: var(--green);
+    color: var(--dark);
+
+    padding: 13px 27px;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: var(--green-light);
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.services-hero {
+    width: 90%;
+    max-width: 1200px;
+    min-height: 430px;
+
+    margin: 30px auto 40px;
+    background-color: #E5EAE4;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 80px 20px;
+
+    background:
+        linear-gradient(
+            rgba(35, 48, 39, 0.35),
+            rgba(35, 48, 39, 0.35)
+        ),
+        url("https://i.postimg.cc/N0XSCHXn/Joyful-Dogs-Racing-Across-Green-Fields.png")
+        center / cover no-repeat;
+}
+.hero-content {
+    max-width: 750px;
+    color: var(--white);
+}
+
+.eyebrow {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    max-width: 580px;
+    margin: 0 auto 28px;
+    font-size: 16px;
+}
+
+
+/* =====================================
+   SERVICES INTRO
+===================================== */
+
+.services-intro {
+    width: 85%;
+    max-width: 1000px;
+
+    margin: 0 auto 40px;
+    padding: 45px 25px;
+
+    text-align: center;
+    background: var(--white);
+   border: 1px solid var(--border);
+
+    border-radius: 12px;
+}
+
+.services-intro .eyebrow {
+    color: #23965D;
+}
+
+.services-intro h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark);
+    font-size: 39px;
+    margin-bottom: 14px;
+}
+
+.services-intro p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* =====================================
+   SERVICES CONTAINER
+===================================== */
+
+.services-container {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    padding: 20px 25px 90px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+
+/* =====================================
+   SERVICE CARDS
+===================================== */
+
+.service-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 8px 30px rgba(48, 59, 52, 0.06);
+
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    box-shadow: 0 12px 35px rgba(48, 59, 52, 0.10);
+}
+
+
+/* ALTERNATING LAYOUT */
+
+.service-card.reverse .service-image {
+    order: 2;
+}
+
+.service-card.reverse .service-content {
+    order: 1;
+}
+
+
+/* =====================================
+   SERVICE IMAGES
+===================================== */
+
+.service-image {
+    position: relative;
+
+    min-height: 390px;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.house-image {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrxvvpX6xKBC4qoamN-zOgj77ECYg8yWiQWLTmHf0lyA&s=10");
+}
+
+.walking-image {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSukDG9LucaXXa0Nh2qlvY81kAiuudobVwo1u4miPixYw&s=10");
+}
+
+.dropin-image {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRloU-Iwg0IKoc2Qo91fedCXzIQ34LSiuAdGbddizF1bQ&s=10");
+}
+
+
+/* IMAGE LABEL */
+
+.service-tag {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+
+    background: var(--white);
+    color: var(--dark);
+
+    padding: 8px 15px;
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   SERVICE CONTENT
+===================================== */
+
+.service-content {
+    padding: 45px 42px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.service-number {
+    color: #23965D;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+.service-content h2 {
+    font-family: 'Playfair Display', serif;
+
+    color: var(--dark);
+
+    font-size: 33px;
+    margin-bottom: 13px;
+}
+
+.service-content p {
+    color: var(--muted);
+
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* SERVICE LIST */
+
+.service-content ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.service-content li {
+    position: relative;
+
+    padding-left: 24px;
+    margin-bottom: 9px;
+
+    font-size: 13px;
+    color: var(--text);
+}
+
+.service-content li::before {
+    content: "✓";
+
+    position: absolute;
+    left: 0;
+
+    color: #23965D;
+    font-weight: 700;
+}
+
+
+/* SERVICE LINKS */
+
+.service-button {
+    margin-top: auto;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--dark);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    border-bottom: 2px solid var(--green);
+    padding-bottom: 5px;
+
+    transition: 0.3s;
+}
+
+.service-button:hover {
+    color: #23965D;
+    border-color: #23965D;
+    gap: 18px;
+}
+
+
+/* =====================================
+   CLOSING CTA
+===================================== */
+
+.services-cta {
+    text-align: center;
+
+    padding: 80px 20px;
+
+    background: #E5F8EC;
+}
+
+.services-cta .eyebrow {
+    color: #23965D;
+}
+
+.services-cta h2 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: 36px;
+    color: var(--dark);
+
+    margin-bottom: 15px;
+}
+
+.services-cta p {
+    max-width: 550px;
+
+    margin: 0 auto 25px;
+
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+    background-color: var(--footer);
+    color: var(--white);
+
+    text-align: center;
+
+    padding: 25px 15px;
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.copyright {
+    margin-bottom: 4px;
+}
+
+.footer-credit {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 12px;
+}
+
+.footer-credit a {
+    color: var(--white);
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.footer-credit a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 850px) {
+
+    .service-content {
+        padding: 30px 25px;
+    }
+
+    .service-image {
+        min-height: 350px;
+    }
+
+    .service-content h2 {
+        font-size: 28px;
+    }
+
+    .main-nav {
+        gap: 16px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 650px) {
+
+    /* HEADER */
+
+    .site-header {
+        padding: 15px 5%;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .main-nav {
+        width: 100%;
+
+        justify-content: center;
+        flex-wrap: wrap;
+
+        gap: 12px 18px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .main-nav .nav-button {
+        padding: 8px 13px;
+    }
+
+
+    /* HERO */
+
+    .services-hero {
+        min-height: 380px;
+        padding: 65px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+
+    /* INTRO */
+
+    .services-intro {
+        padding: 65px 22px 35px;
+    }
+
+    .services-intro h2 {
+        font-size: 32px;
+    }
+
+
+    /* SERVICE CARDS */
+
+    .services-container {
+        padding: 15px 16px 65px;
+        gap: 25px;
+    }
+
+    .service-card {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card.reverse .service-image,
+    .service-card.reverse .service-content {
+        order: initial;
+    }
+
+    .service-image {
+        min-height: 245px;
+    }
+
+    .service-content {
+        padding: 28px 25px 32px;
+    }
+
+    .service-content h2 {
+        font-size: 29px;
+    }
+
+
+    /* CTA */
+
+    .services-cta {
+        padding: 65px 22px;
+    }
+
+    .services-cta h2 {
+        font-size: 29px;
+    }
+
+
+    /* FOOTER */
+
+    .site-footer {
+        padding: 22px 15px;
+    }
+
+}
+
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+
+    .main-nav {
+        gap: 10px;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .hero-content h1 {
+        font-size: 31px;
+    }
+
+    .service-content {
+        padding: 25px 20px;
+    }
+
+}
