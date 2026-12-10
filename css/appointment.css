@@ -428,6 +428,24 @@ body {
 
     margin-bottom: 12px;
 }
+.appointments-closing a {
+    display: inline-block;
+
+    color: var(--text);
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: color 0.3s ease;
+}
+
+.appointments-closing a:hover,
+.appointments-closing a.active {
+    color: var(--green-dark);
+}
 
 .appointments-closing p {
     max-width: 650px;
