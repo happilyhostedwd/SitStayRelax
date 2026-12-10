@@ -430,22 +430,25 @@ body {
 }
 .appointments-closing a {
     display: inline-block;
+    padding: 12px 22px;
 
     color: var(--white);
     text-decoration: none;
-    background-color: #41DC8E;
-    background-size: 40px 20px 40px 20px;
+    background-color: var(--green);
+    border-radius: 8px;
+
     font-size: 14px;
     font-weight: 600;
 
     white-space: nowrap;
 
-    transition: color 0.3s ease;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .appointments-closing a:hover,
-.appointments-closing a.active {
-    color: var(--green-dark);
+.appointments-closing a:focus-visible {
+    background-color: var(--green-dark);
+    transform: translateY(-2px);
 }
 
 .appointments-closing p {
