@@ -431,9 +431,10 @@ body {
 .appointments-closing a {
     display: inline-block;
 
-    color: var(--text);
+    color: var(--white);
     text-decoration: none;
-
+    background-color: #41DC8E;
+    background-size: 40px 20px 40px 20px;
     font-size: 14px;
     font-weight: 600;
 
